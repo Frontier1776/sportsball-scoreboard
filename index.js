@@ -22,3 +22,9 @@ function add2Guest(){
 function add3Guest(){
     scoreGuestEl.innerText = guest += 3
 }
+function reset(){
+    home =0
+    guest =0
+    scoreHomeEl.innerText = home
+    scoreGuestEl.innerText = guest 
+}

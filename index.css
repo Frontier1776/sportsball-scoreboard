@@ -3,11 +3,12 @@ body {
     text-align: center;
     background-color: #003049;
     width: 300px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 h2{
     color: #fdf0d5;
-    width: fit-content;
+    width: 225px;
     background-color: #c1121f;
     margin: 10px auto 0px auto;
     padding: 5px 10px;
@@ -52,4 +53,13 @@ button{
     margin: 5px 0px;
     text-shadow: 1px 1px #780000;
     border-radius: 5px;
+}
+
+#reset{
+    color: #fdf0d5;
+    width: fit-content;
+    background-color: #c1121f;
+    margin: 10px auto 0px auto;
+    padding: 5px 10px;
+    border: #780000 2px solid;
 }
